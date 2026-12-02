@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Portfolio of Andre Sinaga, Informatics student: skills, selected projects, experience and contact."
+    />
+    <title>ANDRE SINAGA — Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <b>ANDRE SINAGA</b><button id="burger" aria-label="Menu">Menu</button>
+      <ul id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section id="home">
+      <div>
+        <div class="tag">Hello, I’m</div>
+        <h1>ANDRE<br />SINAGA</h1>
+        <p class="role">
+          Turning Ideas Into Digital Experiences.<br /><span
+            style="color: var(--mute)"
+            >Passionate about </span
+          ><span id="tw"></span>
+        </p>
+        <p class="lead">
+          An Informatics student passionate about software engineering, modern
+          web technologies, and innovative digital solutions.
+        </p>
+        <div class="btns">
+          <a class="btn" href="#projects">Explore My Work</a
+          ><a class="btn" href="#contact">Contact Me</a
+          ><a class="btn" id="cvbtn" hidden download>Download CV</a>
+        </div>
+        <span class="status"><i></i>Currently Learning &amp; Building</span>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="tag">About</div>
+      <h2>BEYOND THE CODE.</h2>
+      <div class="grid">
+        <div class="card rv">
+          <div class="thumb" id="aboutPhoto" style="aspect-ratio: 4/5">
+            PROFILE PHOTO
+          </div>
+          <h3>Immanuel Andre Tua Sinaga</h3>
+          <p style="color: var(--mute)">
+            I’m Andre Sinaga, an Informatics student passionate about
+            technology, software engineering, and building meaningful digital
+            experiences. I enjoy learning new technologies, developing
+            applications, exploring creative ideas, and creating digital
+            solutions to solve real-world problems.
+          </p>
+        </div>
+        <div class="card rv">
+          <h3>Education</h3>
+          <p style="color: var(--mute)">
+            Informatics, Universitas Satya Terra Bhinneka.
+          </p>
+          <h3>Career Goal</h3>
+          <p style="color: var(--mute)">Software Engineer.</p>
+          <h3>Technical Interests</h3>
+          <p style="color: var(--mute)">
+            Software Engineering, Web &amp; Mobile Development, Artificial
+            Intelligence, Digital Technology.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="tag">Skills</div>
+      <h2>TECH STACK.</h2>
+      <div class="grid" id="skillGrid"></div>
+      <p style="color: var(--mute); font-size: 13px; margin-top: 14px">
+        Status labels (Exploring / Learning / Familiar) are editable in the
+        SKILLS data below, with no made-up percentages.
+      </p>
+    </section>
+
+    <section id="projects">
+      <div class="tag">Projects</div>
+      <h2>SELECTED WORKS.</h2>
+      <div class="filters" id="pf"></div>
+      <div class="grid" id="pg"></div>
+    </section>
+
+    <section id="experience">
+      <div class="tag">Experience</div>
+      <h2>LEADERSHIP &amp; COLLABORATION.</h2>
+      <div class="card rv" style="margin-bottom: 30px">
+        <h3>Wakil Ketua Umum — HIMA Informatika / FOIS</h3>
+        <small style="color: var(--mute)">2025/2026</small>
+        <p style="color: var(--mute)">
+          Actively involved in organizational leadership, teamwork, event
+          coordination, collaboration, and student development.
+        </p>
+      </div>
+      <div class="tl" id="tl"></div>
+    </section>
+
+    <section id="gallery">
+      <div class="tag">Gallery</div>
+      <h2>MOMENTS.</h2>
+      <div class="filters" id="gf"></div>
+      <div class="masonry" id="gm"></div>
+    </section>
+
+    <section id="contact">
+      <div class="tag">Contact</div>
+      <h2>LET’S BUILD SOMETHING.</h2>
+      <p id="links" class="chips" style="margin: 0 0 20px"></p>
+      <form id="cf">
+        <input name="n" placeholder="Name" required /><input
+          name="e"
+          type="email"
+          placeholder="Email"
+          required
+        /><input name="s" placeholder="Subject" required /><textarea
+          name="m"
+          rows="5"
+          placeholder="Message"
+          required
+        ></textarea
+        ><button class="btn" type="submit">Send Message</button
+        ><small id="fmsg" style="color: var(--mute)"></small>
+      </form>
+    </section>
+    <footer>
+      © 2026 Andre Sinaga — Turning Ideas Into Digital Experiences.
+    </footer>
+
+    <div id="lb">
+      <button class="btn x" id="lbx">Close</button>
+      <div class="box">
+        <img id="lbi" alt="" />
+        <p id="lbc"></p>
+        <button class="btn" id="lbp">Prev</button>
+        <button class="btn" id="lbn">Next</button>
+      </div>
+    </div>
+    <div id="md">
+      <button class="btn x" id="mdx">Close</button>
+      <div class="box card" id="mdb"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
